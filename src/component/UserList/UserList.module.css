@@ -1,0 +1,20 @@
+h2,p{
+    margin: 0;
+    padding: 0;
+    color: black;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.list{
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+.item{
+    background-color: white;
+    border-radius: 25px;
+    padding: 20px;
+}

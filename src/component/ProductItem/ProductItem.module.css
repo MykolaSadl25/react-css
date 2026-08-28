@@ -1,0 +1,46 @@
+.item{
+    padding: 30px;
+    outline: 1px solid grey;
+    border-radius: 25px;
+}
+
+.minQuantity{
+    font-size: 30px;
+    color: greenyellow;
+}
+
+.cheap{
+    background-color: green;
+}
+
+.expensive{
+    background-color: blue;
+}
+
+.quantity{
+    color: aquamarine;
+}
+
+.name{
+    font-size: medium;
+}
+.category{
+    color: aqua;
+}
+.price{
+    margin-top: 20px;
+}
+
+.price1{
+    background-color: red;
+}
+
+.price2{
+    background-color: green;
+}
+.price3{
+    background-color: blue;
+}
+.price4{
+    background-color: blueviolet;
+}

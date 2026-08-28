@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "name": "Олександр Петренко",
+    "age": 16,
+    "course": "Frontend",
+    "group": "FE-12",
+    "averageGrade": 92,
+    "isActive": true
+  },
+  {
+    "id": 2,
+    "name": "Марія Коваленко",
+    "age": 17,
+    "course": "Frontend",
+    "group": "FE-12",
+    "averageGrade": 88,
+    "isActive": true
+  },
+  {
+    "id": 3,
+    "name": "Андрій Мельник",
+    "age": 15,
+    "course": "Python",
+    "group": "PY-08",
+    "averageGrade": 76,
+    "isActive": true
+  },
+  {
+    "id": 4,
+    "name": "Софія Бондар",
+    "age": 16,
+    "course": "Frontend",
+    "group": "FE-11",
+    "averageGrade": 95,
+    "isActive": true
+  },
+  {
+    "id": 5,
+    "name": "Дмитро Шевченко",
+    "age": 17,
+    "course": "Python",
+    "group": "PY-08",
+    "averageGrade": 81,
+    "isActive": false
+  },
+  {
+    "id": 6,
+    "name": "Анна Ткаченко",
+    "age": 15,
+    "course": "Frontend",
+    "group": "FE-11",
+    "averageGrade": 90,
+    "isActive": true
+  },
+  {
+    "id": 7,
+    "name": "Максим Лисенко",
+    "age": 16,
+    "course": "JavaScript",
+    "group": "JS-05",
+    "averageGrade": 85,
+    "isActive": true
+  },
+  {
+    "id": 8,
+    "name": "Вікторія Романюк",
+    "age": 17,
+    "course": "JavaScript",
+    "group": "JS-05",
+    "averageGrade": 97,
+    "isActive": true
+  }
+]
